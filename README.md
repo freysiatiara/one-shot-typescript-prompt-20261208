@@ -1,5 +1,8 @@
-# One-Shot TypeScript Prompt Formula
+# one-shot-typescript-prompt-20261208
 
+[![make.fun bounty](https://make.fun/badge/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351.svg)](https://make.fun/bounty/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)
+[![make.fun rank](https://make.fun/badge/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351/freysiatiara/one-shot-typescript-prompt-20261208/rank.svg)](https://make.fun/bounty/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)
+[![make.fun reward](https://make.fun/badge/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351/freysiatiara/one-shot-typescript-prompt-20261208/reward.svg)](https://make.fun/bounty/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)
 [![make.fun bounty](https://img.shields.io/badge/make.fun-One--Shot%20TypeScript%20Prompt%20Formula-blue)](https://make.fun/bounty/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
